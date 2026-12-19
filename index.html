@@ -1,0 +1,603 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Tanya Nails</title>
+<meta name="claude:search" content="Website for Tanya Nails, a mobile nail and lash studio in Cape Town that comes to clients' homes, offices and events. Visitors swipe through a portfolio of nail and lash work, read the treatment menu with Rand prices, see Google reviews and send a booking request by WhatsApp or phone. Dark plum and blush beauty-salon look with an elegant Bodoni serif and nail-shaped photo frames, designed mobile-first.">
+<meta name="description" content="Mobile nail and lash technician in Cape Town. Gel, extensions, rubber base, nail art and lash extensions at your home, office or event. Rated 5.0 on Google.">
+<meta name="theme-color" content="#1c1418">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..600;1,6..96,400..500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+/* Mobile-first tokens. Type scale: 14 / 16 / 20 / 24 / 32 / 40+ ; spacing: 8 / 16 / 24 / 40 / 64 */
+:root{color-scheme:dark;--noir:#1c1418;--plum:#271c21;--line:#45333b;--ivory:#f7f0ea;--ink:#2a1d22;--blush:#ebc8c2;--rose:#9c4f57;--gold:#c9a56f;--mute:#bba6ad;--soft:#e3d6da;
+--serif:"Bodoni Moda",Didot,"Times New Roman",serif;--sans:Jost,"Helvetica Neue",Arial,sans-serif;--g:20px;--pad:72px;--arch:50% 50% 14px 14px / 28% 28% 14px 14px;--ease:cubic-bezier(.2,.7,.2,1)}
+@media(min-width:720px){:root{--g:40px;--pad:104px}}
+@media(min-width:1100px){:root{--g:max(5vw,48px);--pad:136px}}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:64px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--noir);color:var(--soft);font:300 16px/1.6 var(--sans);overflow-x:clip;-webkit-font-smoothing:antialiased;-webkit-tap-highlight-color:transparent}
+@media(min-width:720px){body{font-size:17px}}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}
+h1,h2,h3{font-family:var(--serif);font-weight:400;color:#fbf3f5;margin:0;line-height:1.05;letter-spacing:-.012em}
+h2{font-size:clamp(34px,8.6vw,60px)}
+h3{font-size:clamp(24px,6vw,32px)}
+p{margin:0}
+.band{padding:var(--pad) var(--g)}
+.wrap{max-width:1240px;margin:0 auto}
+.lede{color:var(--mute);margin-top:16px;max-width:32em}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 24px;border-radius:999px;font:500 16px/1 var(--sans);text-decoration:none;border:1px solid transparent;cursor:pointer;white-space:nowrap;transition:background .25s,border-color .25s,color .25s}
+.btn svg{width:19px;height:19px;flex:none}
+.solid{background:var(--blush);color:var(--noir)}.solid:hover{background:#f7dcd6}
+.ghost{border-color:var(--line);color:#fbf3f5;background:transparent}.ghost:hover{border-color:var(--blush)}
+.dark{background:var(--ink);color:#fff}.dark:hover{background:#3e2b32}
+.ic{width:48px;height:48px;flex:none;border-radius:50%;border:1px solid var(--line);background:transparent;color:#fbf3f5;display:inline-grid;place-items:center;cursor:pointer;transition:border-color .2s}
+.ic:hover{border-color:var(--blush)}.ic svg{width:18px;height:18px}
+:focus-visible{outline:2px solid var(--blush);outline-offset:3px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"NailSalon","name":"Tanya Nails","description":"Mobile nail and lash studio serving homes, offices and events in Cape Town.","telephone":"+27613952654","priceRange":"R180–R500","address":{"@type":"PostalAddress","streetAddress":"12 Highclere Street","addressLocality":"Maitland, Cape Town","postalCode":"7405","addressRegion":"Western Cape","addressCountry":"ZA"},"areaServed":"Cape Town","sameAs":["https://www.instagram.com/tanyanailsmobilsolon","https://www.facebook.com/p/Tanya-Nails-And-Beauty-100077450442499/"]}</script>
+</head>
+<body>
+
+<style>
+.hd{position:sticky;top:0;z-index:40;background:rgba(28,20,24,.88);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid rgba(69,51,59,.7)}
+.hd .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;height:60px;padding:0 var(--g);max-width:calc(1240px + 2*var(--g))}
+.mark{text-decoration:none;display:flex;flex-direction:column;line-height:1}
+.mark b{font:italic 500 24px/1 var(--serif);color:#fbf3f5}
+.mark span{font-size:12px;color:var(--mute);margin-top:4px;letter-spacing:.02em}
+.hd nav,.hd .btn{display:none}
+.mbtn{min-height:44px;padding:0 4px 0 14px;background:none;border:0;color:#fbf3f5;font:400 16px var(--sans);display:flex;align-items:center;gap:10px;cursor:pointer}
+.mbtn i{width:22px;height:10px;position:relative;display:block}
+.mbtn i::before,.mbtn i::after{content:"";position:absolute;left:0;right:0;height:1.5px;background:currentColor;transition:transform .35s var(--ease),top .35s var(--ease)}
+.mbtn i::before{top:0}.mbtn i::after{top:8px}
+.mbtn[aria-expanded=true] i::before{top:4px;transform:rotate(45deg)}.mbtn[aria-expanded=true] i::after{top:4px;transform:rotate(-45deg)}
+@media(min-width:960px){
+ .hd .wrap{height:72px}
+ .hd nav{display:flex;gap:32px;font-size:15.5px}
+ .hd nav a{text-decoration:none;color:var(--mute);padding:10px 0}.hd nav a:hover{color:#fff}
+ .hd .btn{display:inline-flex;min-height:46px;padding:0 22px;font-size:15px}
+ .mbtn{display:none}
+}
+.ov{position:fixed;inset:60px 0 0;z-index:35;background:var(--noir);padding:28px var(--g) calc(28px + env(safe-area-inset-bottom));display:flex;flex-direction:column;justify-content:space-between;clip-path:inset(0 0 100% 0);visibility:hidden;transition:clip-path .55s var(--ease),visibility 0s .55s}
+.ov.open{clip-path:inset(0 0 0 0);visibility:visible;transition:clip-path .55s var(--ease)}
+.ov ul{list-style:none;margin:0;padding:0}
+.ov li{border-bottom:1px solid var(--line)}
+.ov li a{display:flex;justify-content:space-between;align-items:baseline;padding:18px 0;text-decoration:none;font:400 clamp(34px,10vw,48px)/1 var(--serif);color:#fbf3f5}
+.ov li a small{font:300 14px var(--sans);color:var(--mute)}
+.ov .foot{display:grid;gap:12px}
+.ov .foot p{color:var(--mute);font-size:15px}
+@media(min-width:960px){.ov{display:none}}
+</style>
+<header class="hd">
+  <div class="wrap">
+    <a class="mark" href="#top" aria-label="Tanya Nails, back to top"><b>Tanya Nails</b><span>Mobile nail &amp; lash studio</span></a>
+    <nav aria-label="Main"><a href="#work">Portfolio</a><a href="#menu">Prices</a><a href="#reviews">Reviews</a><a href="#about">About</a></nav>
+    <a class="btn solid" href="#book">Book an appointment</a>
+    <button class="mbtn" id="mbtn" aria-expanded="false" aria-controls="ov">Menu<i aria-hidden="true"></i></button>
+  </div>
+</header>
+<div class="ov" id="ov" aria-label="Site menu">
+  <ul>
+    <li><a href="#work">Portfolio<small>Recent work</small></a></li>
+    <li><a href="#menu">Prices<small>Treatment menu</small></a></li>
+    <li><a href="#reviews">Reviews<small>5.0 on Google</small></a></li>
+    <li><a href="#about">About<small>Meet Tanya</small></a></li>
+    <li><a href="#book">Book<small>WhatsApp or call</small></a></li>
+  </ul>
+  <div class="foot">
+    <a class="btn solid" href="#book">Book an appointment</a>
+    <a class="btn ghost" href="tel:+27613952654">Call 061 395 2654</a>
+  </div>
+</div>
+
+<style>
+.hero{position:relative;padding-bottom:var(--pad)}
+.hero figure{margin:0;position:relative;height:clamp(300px,52svh,560px);overflow:hidden}
+.hero figure img{width:100%;height:100%;object-fit:cover;object-position:50% 40%;animation:settle 1.8s var(--ease) both}
+.hero figure::after{content:"";position:absolute;inset:0;background:linear-gradient(to bottom,rgba(28,20,24,0) 45%,rgba(28,20,24,.75) 80%,var(--noir))}
+.hero .copy{position:relative;margin-top:-88px;padding:0 var(--g)}
+.hero h1{font-size:clamp(40px,10.8vw,100px);line-height:1;font-variation-settings:"opsz" 96;max-width:11em}
+.hero .lede{margin-top:16px;font-size:16px}
+.cta{display:flex;gap:10px;margin-top:24px}
+.cta .solid{flex:1}
+.cta .ghost{padding:0 22px}
+.num{display:none}
+.rating{display:flex;align-items:center;gap:10px;margin-top:20px;font-size:14px;color:var(--mute)}
+.stars{color:var(--gold);letter-spacing:2px}
+.rating b{color:#fbf3f5;font-weight:500}
+@keyframes settle{from{opacity:0;transform:scale(1.06)}to{opacity:1;transform:none}}
+@media(min-width:720px){.hero figure{height:50svh}.cta{max-width:460px}.hero .lede{font-size:18px}}
+@media(min-width:960px){
+ .hero{padding:clamp(48px,6vw,88px) var(--g) var(--pad)}
+ .hero .in{max-width:1240px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(40px,6vw,96px);align-items:center}
+ .hero figure{order:2;height:auto;overflow:visible;justify-self:end;width:100%;max-width:470px}
+ .hero figure img{aspect-ratio:3/4;border-radius:var(--arch)}
+ .hero figure::after{inset:-14px;background:none;border:1px solid rgba(201,165,111,.45);border-radius:var(--arch)}
+ .hero .copy{margin:0;padding:0}
+ .hero h1{font-size:clamp(56px,6.2vw,92px)}
+ .num{display:inline}
+ .cta{flex-wrap:wrap}.cta .solid{flex:none}
+ .rating{margin-top:32px;font-size:15px}
+}
+</style>
+<section class="hero" id="top">
+  <div class="in">
+    <figure><img src="img/french-gold-flower.webp" alt="Classic white French manicure with a marble accent nail and gold flower charm" width="1170" height="1140" fetchpriority="high"></figure>
+    <div class="copy">
+      <h1>Nails and lashes, done beautifully at your door.</h1>
+      <p class="lede">Tanya’s mobile studio comes to your home, office or event anywhere in Cape Town.</p>
+      <div class="cta" id="heroCta">
+        <a class="btn solid" href="#book"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></svg>Book on WhatsApp</a>
+        <a class="btn ghost" href="tel:+27613952654">Call<span class="num">&nbsp;061 395 2654</span></a>
+      </div>
+      <p class="rating"><span class="stars" aria-hidden="true">★★★★★</span><span><b>5.0 on Google</b> from 31 client reviews</span></p>
+    </div>
+  </div>
+</section>
+
+<style>
+.reveal img{will-change:auto}
+@supports (animation-timeline:view()){
+ .reveal img{animation:unmask linear both;animation-timeline:view();animation-range:entry 0% cover 35%}
+ @keyframes unmask{from{clip-path:inset(22% 0 0 0);transform:scale(1.08)}to{clip-path:inset(0 0 0 0);transform:none}}
+}
+.svc .list{margin-top:40px;border-top:1px solid var(--line)}
+.item{display:grid;grid-template-columns:92px minmax(0,1fr);gap:20px;align-items:center;padding:20px 0;border-bottom:1px solid var(--line);text-decoration:none}
+.item .ph{aspect-ratio:4/5;border-radius:var(--arch);overflow:hidden;background:var(--plum)}
+.item .ph img{width:100%;height:100%;object-fit:cover}
+.item .ph.spa{display:grid;place-items:center;background:linear-gradient(165deg,#3b2a31,#231920)}
+.item .ph.spa svg{width:46%;color:var(--gold)}
+.item h3{display:flex;justify-content:space-between;align-items:baseline;gap:12px}
+.item h3 small{font:400 14px var(--sans);color:var(--blush);white-space:nowrap}
+.item p{color:var(--mute);font-size:15px;margin-top:6px;line-height:1.5}
+@media(min-width:720px){
+ .svc .list{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,2.6vw,36px);border:0;margin-top:56px}
+ .item{display:block;padding:0;border:0}
+ .item .ph{aspect-ratio:4/5}
+ .item h3{margin-top:24px}
+ .item p{font-size:16px;margin-top:10px}
+ .item:hover .ph img{transform:scale(1.03);transition:transform 1s var(--ease)}
+}
+</style>
+<section class="band svc" id="services">
+  <div class="wrap">
+    <h2>A salon visit, without leaving home</h2>
+    <div class="list">
+      <a class="item reveal" href="#menu">
+        <div class="ph"><img src="img/red-french-stiletto.webp" alt="Long stiletto nails with red French tips" loading="lazy"></div>
+        <div><h3>Nails <small>from R180</small></h3><p>Gel manicures and pedicures, extensions, rubber base, French, chrome and hand-painted art.</p></div>
+      </a>
+      <a class="item reveal" href="#menu">
+        <div class="ph"><img src="img/lashes-wispy.webp" alt="Close-up of fluffy volume lash extensions" loading="lazy"></div>
+        <div><h3>Lashes <small>from R300</small></h3><p>Classic, hybrid and volume lash extensions, with volume refills to keep your set full.</p></div>
+      </a>
+      <a class="item" href="#menu">
+        <div class="ph spa"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.2" aria-hidden="true"><path d="M24 40c-6-5-9-11-9-17 0-5 4-10 9-13 5 3 9 8 9 13 0 6-3 12-9 17Z"/><path d="M24 40c-8-1-15-6-17-15 5-1 10 0 14 3"/><path d="M24 40c8-1 15-6 17-15-5-1-10 0-14 3"/></svg></div>
+        <div><h3>Massage <small>R450</small></h3><p>A full body massage in your own space. Easy to add to a nail or lash appointment.</p></div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<style>
+.work{background:var(--plum);padding-left:0;padding-right:0}
+.work .head{padding:0 var(--g);display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:20px 24px}
+.chips{display:flex;gap:8px}
+.chip{min-height:44px;padding:0 18px;border-radius:999px;border:1px solid var(--line);background:none;color:var(--mute);font:400 15px var(--sans);cursor:pointer;transition:background .25s,color .25s,border-color .25s}
+.chip[aria-pressed=true]{background:var(--blush);border-color:var(--blush);color:var(--noir)}
+.gal{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding:0 var(--g);scroll-padding:0 var(--g);margin-top:32px;scrollbar-width:none;overscroll-behavior-x:contain}
+.gal::-webkit-scrollbar{display:none}
+.gal button{all:unset;flex:0 0 76%;aspect-ratio:4/5;scroll-snap-align:start;border-radius:14px;overflow:hidden;position:relative;cursor:zoom-in;background:#33252c}
+.gal button:focus-visible{outline:2px solid var(--blush);outline-offset:-2px}
+.gal button[hidden]{display:none}
+.gal img{width:100%;height:100%;object-fit:cover}
+.gal span{position:absolute;left:0;right:0;bottom:0;padding:40px 16px 14px;font-size:14px;color:#fff;background:linear-gradient(transparent,rgba(20,13,16,.75))}
+.gnav{display:flex;align-items:center;gap:10px;padding:0 var(--g);margin-top:20px}
+.gnav .count{margin-left:auto;color:var(--mute);font-size:14px}
+.insta{padding:0 var(--g);margin-top:28px;color:var(--mute);font-size:15px}
+.insta a{color:var(--blush)}
+@media(min-width:720px){
+ .work{padding-left:var(--g);padding-right:var(--g)}
+ .work .head,.insta{padding:0}
+ .gal{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-auto-rows:clamp(180px,24vw,300px);grid-auto-flow:dense;overflow:visible;padding:0;margin-top:48px;gap:clamp(10px,1.3vw,16px)}
+ .gal button{aspect-ratio:auto}
+ .gal .big{grid-column:span 2;grid-row:span 2}.gal .tall{grid-row:span 2}
+ .gal span{opacity:0;transition:opacity .3s}.gal button:hover span,.gal button:focus-visible span{opacity:1}
+ .gal button img{transition:transform .9s var(--ease)}.gal button:hover img{transform:scale(1.04)}
+ .gnav{display:none}
+}
+@media(min-width:1100px){.gal{grid-template-columns:repeat(4,minmax(0,1fr))}}
+</style>
+<section class="band work" id="work">
+  <div class="wrap">
+    <div class="head">
+      <div><h2>Recent work</h2><p class="lede">Tap any photo to see it up close, then book the look you love.</p></div>
+      <div class="chips" role="group" aria-label="Filter portfolio">
+        <button class="chip" aria-pressed="true" data-f="all">All</button>
+        <button class="chip" aria-pressed="false" data-f="nails">Nails</button>
+        <button class="chip" aria-pressed="false" data-f="lashes">Lashes</button>
+      </div>
+    </div>
+    <div class="gal" id="gal" aria-label="Portfolio photos"></div>
+    <div class="gnav"><button class="ic" id="gPrev" aria-label="Previous photo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M15 5l-7 7 7 7"/></svg></button><button class="ic" id="gNext" aria-label="Next photo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M9 5l7 7-7 7"/></svg></button><span class="count" id="gCount"></span></div>
+    <p class="insta">New sets go up first on Instagram at <a href="https://www.instagram.com/tanyanailsmobilsolon">@tanyanailsmobilsolon</a><span data-fb hidden> and on <a data-fbl href="#">Facebook</a></span></p>
+  </div>
+</section>
+
+<style>
+dialog.lb{position:fixed;inset:0;width:100%;height:100%;max-width:none;max-height:none;margin:0;padding:0;border:0;background:rgba(20,13,16,.97);color:#fff;overflow:hidden}
+dialog.lb::backdrop{background:rgba(20,13,16,.97)}
+.lbt{display:flex;justify-content:space-between;align-items:center;padding:calc(10px + env(safe-area-inset-top)) var(--g) 10px;font-size:14px;color:var(--mute)}
+.track{display:flex;height:calc(100% - 152px);overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;overscroll-behavior:contain}
+.track::-webkit-scrollbar{display:none}
+.slide{flex:0 0 100%;margin:0;scroll-snap-align:center;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:0 var(--g);gap:16px}
+.slide img{max-height:100%;min-height:0;width:auto;max-width:100%;object-fit:contain;border-radius:10px;flex:0 1 auto}
+.slide p{font-size:15px;color:var(--soft);text-align:center;flex:none}
+.lbb{display:flex;gap:10px;justify-content:center;align-items:center;padding:12px var(--g) calc(16px + env(safe-area-inset-bottom))}
+.lbb .solid{min-width:220px}
+.lbb .ic{display:none}
+@media(min-width:720px){.lbb .ic{display:inline-grid}}
+</style>
+<dialog class="lb" id="lb" aria-label="Portfolio viewer">
+  <div class="lbt"><span id="lbCount"></span><button class="ic" id="lbClose" aria-label="Close viewer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>
+  <div class="track" id="track"></div>
+  <div class="lbb"><button class="ic" id="lbPrev" aria-label="Previous photo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M15 5l-7 7 7 7"/></svg></button><button class="btn solid" id="lbBook">Book this look</button><button class="ic" id="lbNext" aria-label="Next photo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M9 5l7 7-7 7"/></svg></button></div>
+</dialog>
+
+<style>
+.menu{background:var(--ivory);color:var(--ink);color-scheme:light}
+.menu h2,.menu h3{color:var(--ink)}
+.menu .lede{color:#6e5960}
+.mgrid{display:grid;gap:48px;margin-top:40px}
+.menu h3{padding-bottom:14px;border-bottom:1px solid #d8c3be}
+.menu ul{list-style:none;margin:0;padding:0}
+.menu li{display:flex;align-items:baseline;gap:10px;padding:13px 0;border-bottom:1px solid #ece0db;font-size:16px}
+.menu li span{flex:1}
+.menu li b{font-weight:500;font-variant-numeric:tabular-nums}
+.addon{margin-top:20px;padding-left:16px;border-left:2px solid var(--gold)}
+.addon b{display:block;font:500 17px var(--sans)}
+.addon span{color:#6e5960;font-size:15px}
+.fee{margin-top:48px;padding-top:24px;border-top:1px solid #d8c3be;display:grid;gap:20px}
+.fee p{color:#5d4950;font-size:15px}
+@media(min-width:900px){
+ .mgrid{grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(48px,7vw,112px);margin-top:56px}
+ .menu li{font-size:17px;padding:15px 0}
+ .fee{grid-template-columns:minmax(0,1fr) auto;align-items:center}
+}
+</style>
+<section class="band menu" id="menu">
+  <div class="wrap">
+    <h2>Treatment menu</h2>
+    <p class="lede">Clear prices in Rand. A call-out fee is added for mobile visits and confirmed when you book.</p>
+    <div class="mgrid">
+      <div>
+        <h3>Nails</h3>
+        <ul id="mNails"></ul>
+        <p class="addon"><b>Add-ons, R50 each</b><span>French, nail art, chrome or gel soak-off</span></p>
+      </div>
+      <div>
+        <h3>Lash extensions</h3>
+        <ul id="mLashes"></ul>
+        <h3 style="margin-top:48px">Massage</h3>
+        <ul id="mMassage"></ul>
+      </div>
+    </div>
+    <div class="fee"><p>Not sure what to choose? Tell Tanya what you have in mind and she’ll recommend the right treatment.</p><a class="btn dark" href="#book">Book an appointment</a></div>
+  </div>
+</section>
+
+<style>
+.steps{list-style:none;margin:40px 0 0;padding:0;counter-reset:s;border-top:1px solid var(--line)}
+.steps li{display:grid;grid-template-columns:48px minmax(0,1fr);gap:8px 16px;padding:24px 0;border-bottom:1px solid var(--line)}
+.steps li::before{counter-increment:s;content:counter(s);grid-row:span 2;font:italic 400 44px/1 var(--serif);color:var(--blush)}
+.steps h3{font-size:24px}
+.steps p{color:var(--mute);font-size:15px}
+@media(min-width:900px){
+ .steps{grid-template-columns:repeat(3,minmax(0,1fr));display:grid;gap:clamp(32px,4vw,56px);border:0;margin-top:56px}
+ .steps li{display:block;border:0;border-top:1px solid var(--line);padding:28px 0 0}
+ .steps li::before{display:block;font-size:64px;margin-bottom:20px}
+ .steps h3{font-size:28px}.steps p{font-size:16px;margin-top:10px}
+}
+</style>
+<section class="band how">
+  <div class="wrap">
+    <h2>How a mobile visit works</h2>
+    <ol class="steps">
+      <li><h3>Choose your treatments</h3><p>Pick nails, lashes, massage, or combine them for a proper pamper session.</p></li>
+      <li><h3>Send your request</h3><p>Share your preferred day, time and area. Tanya replies on WhatsApp to confirm your slot and the call-out fee.</p></li>
+      <li><h3>She comes to you</h3><p>At home, at the office or at your event. Family pamper days and office bookings are welcome.</p></li>
+    </ol>
+  </div>
+</section>
+
+<style>
+.rev{background:var(--plum)}
+.rev .head{display:flex;justify-content:space-between;align-items:end;gap:16px}
+.score{text-align:right;line-height:1.2}
+.score b{display:block;font:400 clamp(52px,13vw,104px)/1 var(--serif);color:var(--blush)}
+.score span{font-size:13px;color:var(--mute)}
+.qs{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:32px;margin-top:40px;scrollbar-width:none}
+.qs::-webkit-scrollbar{display:none}
+.q{flex:0 0 100%;scroll-snap-align:start;margin:0}
+.q blockquote{margin:0;font:400 clamp(24px,6.2vw,44px)/1.28 var(--serif);color:#fbf3f5;max-width:24em}
+.q figcaption{margin-top:20px;font-size:15px;color:var(--mute)}
+.q figcaption b{color:var(--soft);font-weight:500}
+.qnav{display:flex;gap:10px;align-items:center;margin-top:32px}
+.dots{display:flex;gap:6px;margin-left:auto}
+.dots i{width:6px;height:6px;border-radius:50%;background:var(--line);transition:background .25s,width .25s}
+.dots i.on{background:var(--blush);width:18px;border-radius:3px}
+</style>
+<section class="band rev" id="reviews">
+  <div class="wrap">
+    <div class="head"><h2>What clients say</h2><p class="score"><b>5.0</b><span class="stars" aria-hidden="true">★★★★★</span><br><span>31 Google reviews</span></p></div>
+    <div class="qs" id="qs" tabindex="0" aria-label="Client reviews, swipe for more"></div>
+    <div class="qnav"><button class="ic" id="qPrev" aria-label="Previous review"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M15 5l-7 7 7 7"/></svg></button><button class="ic" id="qNext" aria-label="Next review"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M9 5l7 7-7 7"/></svg></button><span class="dots" id="dots" aria-hidden="true"></span></div>
+  </div>
+</section>
+
+<style>
+.about .wrap{display:grid;gap:40px}
+.about p{color:var(--soft);margin-top:16px;max-width:34em}
+.about p:first-of-type{margin-top:20px}
+.about figure{margin:0;width:86%;max-width:400px}
+.about figure img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:var(--arch)}
+.pf{position:relative;aspect-ratio:4/5;border-radius:var(--arch);background:radial-gradient(120% 80% at 50% 30%,#3a2a31,#241a1f 70%);display:grid;place-items:center;overflow:hidden}
+.pf::before{content:"";position:absolute;inset:12px;border:1px dashed rgba(201,165,111,.55);border-radius:var(--arch)}
+.pf::after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(135deg,rgba(235,200,194,.035) 0 1px,transparent 1px 14px);pointer-events:none}
+.pf-in{position:relative;z-index:1;display:flex;flex-direction:column;align-items:center;text-align:center;padding:40px 11% 0;gap:10px}
+.pf-in svg{width:clamp(64px,30%,104px);color:var(--gold);opacity:.75;margin-bottom:6px}
+.pf-t{font:italic 400 clamp(22px,5.4vw,30px)/1.1 var(--serif);color:var(--blush)}
+.pf-s{font-size:14px;line-height:1.45;color:var(--mute)}
+.pf-tag{position:absolute;z-index:1;top:clamp(44px,14%,72px);left:50%;transform:translateX(-50%);font-size:12px;letter-spacing:.04em;color:var(--noir);background:var(--gold);padding:4px 12px;border-radius:999px;white-space:nowrap}
+@media(min-width:900px){.about .wrap{grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(48px,8vw,120px);align-items:center}.about figure{width:100%;max-width:460px;order:-1}.about p{font-size:18px}}
+</style>
+<section class="band about" id="about">
+  <div class="wrap">
+    <div>
+      <h2>Meet Tanya</h2>
+      <p>Tanya Nails is a women-owned mobile beauty studio based in Cape Town. Instead of you travelling to a salon, Tanya brings it to you, whether that’s a gel refresh at home, lashes before a big day, or a pamper session for the family or the office.</p>
+      <p>Clients keep coming back for her neat, detailed work and the calm, relaxing way she runs every appointment.</p>
+    </div>
+    <figure class="pf" role="img" aria-label="Placeholder: a photo of Tanya, or Tanya with her team, will go here">
+      <!-- PLACEHOLDER: replace this whole <figure> with <figure><img src="img/tanya.webp" alt="Tanya, founder of Tanya Nails" loading="lazy"></figure> once her photo arrives -->
+      <span class="pf-in">
+        <svg viewBox="0 0 120 120" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><circle cx="60" cy="44" r="19"/><path d="M22 106c3-22 19-36 38-36s35 14 38 36"/><path d="M88 30l4-8m6 14 8-4m-6 14h9" stroke-linecap="round"/></svg>
+        <span class="pf-t">Your photo goes here</span>
+        <span class="pf-s">Tanya, or Tanya with her team.<br>Portrait format works best.</span>
+      </span>
+      <span class="pf-tag">Placeholder</span>
+    </figure>
+  </div>
+</section>
+
+<style>
+.book{background:var(--ivory);color:var(--ink);color-scheme:light}
+.book h2{color:var(--ink)}
+.book .lede{color:#6e5960}
+.quick{display:flex;gap:10px;margin-top:24px}
+.quick .btn{flex:1;padding:0 16px}
+@media(min-width:600px){.q2{display:inline}}
+.quick .ghost{color:var(--ink);border-color:#d4c0bb}.quick .ghost:hover{border-color:var(--ink)}
+.det{margin:32px 0 0;display:grid;gap:14px;font-size:15px}
+.det div{display:grid;grid-template-columns:9.5em minmax(0,1fr);gap:12px;padding-bottom:14px;border-bottom:1px solid #e2d3ce}
+.det dt{color:#857077}.det dd{margin:0}
+.det a{color:var(--ink);text-decoration-color:#cbb3ad;text-underline-offset:3px}
+@media(max-width:420px){.det div{grid-template-columns:minmax(0,1fr);gap:2px}}
+footer p a{color:var(--soft);text-decoration:none}
+.det a,footer p a,.insta a{display:inline-block;padding:12px 0;margin:-12px 0}
+.or{display:flex;align-items:center;gap:14px;margin:40px 0 8px;font-size:14px;color:#7d686e}
+.or::before,.or::after{content:"";flex:1;height:1px;background:#dccbc6}
+form{display:grid;gap:24px}
+.f label,.f legend{display:block;font-size:15px;font-weight:500;margin-bottom:8px;color:var(--ink);padding:0}
+.f small{font-weight:300;color:#857077}
+fieldset.f{border:0;margin:0;padding:0}
+input[type=text],input[type=date],select,textarea{width:100%;min-height:52px;border:1px solid #d4c0bb;border-radius:10px;padding:12px 14px;font:400 16px var(--sans);color:var(--ink);background:#fffdfb;-webkit-appearance:none;appearance:none}
+select{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%232a1d22' stroke-width='1.6'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 14px center;background-size:18px;padding-right:44px}
+textarea{min-height:96px;resize:vertical}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--rose);outline-offset:0;border-color:transparent}
+.two{display:grid;gap:24px}
+.grp{font-size:13px;color:#857077;margin:16px 0 8px}
+.grp:first-of-type{margin-top:4px}
+.pick{display:flex;flex-wrap:wrap;gap:8px}
+.pick label{position:relative;cursor:pointer}
+.pick input{position:absolute;opacity:0;inset:0;margin:0;cursor:pointer}
+.pick span{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 16px;border-radius:999px;border:1px solid #d4c0bb;font-size:15px;background:#fffdfb;transition:background .2s,color .2s,border-color .2s}
+.pick span em{font-style:normal;color:#8a747a;font-size:13.5px}
+.pick input:checked+span{background:var(--ink);border-color:var(--ink);color:#fff}
+.pick input:checked+span em{color:#d9c5cb}
+.pick input:focus-visible+span{outline:2px solid var(--rose);outline-offset:2px}
+.sum{border-top:1px solid #dccbc6;padding-top:20px;display:grid;gap:14px}
+.sum .t{display:flex;justify-content:space-between;align-items:baseline;gap:12px;font-size:15px;color:#6e5960}
+.sum .t b{font:500 28px var(--serif);color:var(--ink)}
+.err{color:#a3283a;font-size:15px;min-height:1.2em}
+.send{width:100%}
+.note{font-size:13.5px;color:#857077;text-align:center}
+@media(min-width:600px){.two{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(min-width:1000px){
+ .book .wrap{display:grid;grid-template-columns:minmax(0,.75fr) minmax(0,1.25fr);gap:clamp(48px,7vw,112px);align-items:start}
+ .book .intro{position:sticky;top:104px}
+ .quick{flex-direction:column;max-width:320px}
+ .or{display:none}
+}
+</style>
+<section class="band book" id="book">
+  <div class="wrap">
+    <div class="intro">
+      <h2>Book your appointment</h2>
+      <p class="lede">Choose your treatments below and your request opens in WhatsApp, ready to send. Or simply call or message Tanya.</p>
+      <div class="quick">
+        <a class="btn dark" href="https://wa.me/27613952654">WhatsApp Tanya</a>
+        <a class="btn ghost" href="tel:+27613952654">Call<span class="num q2">&nbsp;061 395 2654</span></a>
+      </div>
+      <dl class="det">
+        <div><dt>Bookings, calls and WhatsApp</dt><dd><a href="tel:+27613952654">061 395 2654</a></dd></div>
+        <div><dt>Alternative number</dt><dd><a href="tel:+27679309573">067 930 9573</a></dd></div>
+        <div><dt>Based in</dt><dd><a href="https://www.google.com/maps/search/?api=1&amp;query=12+Highclere+Street%2C+Maitland%2C+Cape+Town+7405">12 Highclere Street, Maitland, Cape Town, 7405</a></dd></div>
+        <div><dt>Follow</dt><dd><a href="https://www.instagram.com/tanyanailsmobilsolon">Instagram</a><span data-fb hidden> &nbsp;/&nbsp; <a data-fbl href="#">Facebook</a></span></dd></div>
+      </dl>
+    </div>
+    <div>
+      <p class="or">or send a booking request</p>
+      <form id="bf" novalidate>
+        <div class="two">
+          <div class="f"><label for="fName">Your name</label><input type="text" id="fName" name="name" autocomplete="given-name" placeholder="First name"></div>
+          <div class="f"><label for="fArea">Your suburb</label><input type="text" id="fArea" name="area" autocomplete="address-level2" placeholder="e.g. Milnerton"></div>
+        </div>
+        <fieldset class="f"><legend>Treatments</legend><div id="picks"></div></fieldset>
+        <div class="two">
+          <div class="f"><label for="fDate">Preferred date</label><input type="date" id="fDate" name="date"></div>
+          <div class="f"><label for="fTime">Preferred time</label><select id="fTime" name="time"><option value="">Any time</option><option>Morning</option><option>Afternoon</option><option>Evening</option></select></div>
+        </div>
+        <div class="f"><label for="fNotes">Anything else? <small>(optional)</small></label><textarea id="fNotes" name="notes" placeholder="Design ideas, colours, number of people…"></textarea></div>
+        <div class="sum">
+          <p class="t"><span>Estimated total, before call-out fee</span><b id="tot">R0</b></p>
+          <p class="err" id="err" role="alert"></p>
+          <a class="btn dark send" id="send" href="https://wa.me/27613952654">Send request on WhatsApp</a>
+          <p class="note">Tanya confirms availability, final price and call-out fee on WhatsApp.</p>
+        </div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<style>
+footer{padding:56px var(--g) calc(40px + env(safe-area-inset-bottom));border-top:1px solid var(--line)}
+footer .wrap{display:grid;gap:28px}
+footer nav{display:flex;flex-wrap:wrap;gap:6px 24px}
+footer nav a{color:var(--mute);text-decoration:none;font-size:15px;padding:8px 0}footer nav a:hover{color:#fff}
+footer p{color:var(--mute);font-size:14px}
+@media(min-width:900px){footer .wrap{grid-template-columns:auto 1fr auto;align-items:center}footer nav{justify-content:center}}
+.bar{position:fixed;left:0;right:0;bottom:0;z-index:30;display:flex;gap:10px;padding:10px var(--g) calc(10px + env(safe-area-inset-bottom));background:rgba(28,20,24,.94);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-top:1px solid var(--line);transform:translateY(110%);transition:transform .35s var(--ease)}
+.bar.on{transform:none}
+.bar .solid{flex:1}
+@media(min-width:960px){.bar{display:none}}
+</style>
+<footer>
+  <div class="wrap">
+    <a class="mark" href="#top"><b>Tanya Nails</b><span>Mobile nail &amp; lash studio, Cape Town</span></a>
+    <nav aria-label="Footer"><a href="#work">Portfolio</a><a href="#menu">Prices</a><a href="#reviews">Reviews</a><a href="#book">Book</a><a href="https://www.instagram.com/tanyanailsmobilsolon">Instagram</a><a data-fb data-fbl hidden href="#">Facebook</a></nav>
+    <p>Bookings and WhatsApp <a href="tel:+27613952654">061 395 2654</a><br>Alternative <a href="tel:+27679309573">067 930 9573</a><br>12 Highclere Street, Maitland, Cape Town, 7405<br>© 2026 Tanya Nails</p>
+  </div>
+</footer>
+<div class="bar" id="bar" aria-hidden="true"><a class="btn solid" href="#book" tabindex="-1">Book an appointment</a><a class="btn ghost" href="tel:+27613952654" tabindex="-1">Call</a></div>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+const FACEBOOK='https://www.facebook.com/p/Tanya-Nails-And-Beauty-100077450442499/'; /* paste her Facebook page link here and the Facebook links appear */
+if(FACEBOOK){document.querySelectorAll('[data-fbl]').forEach(a=>a.href=FACEBOOK);document.querySelectorAll('[data-fb]').forEach(e=>e.hidden=false)}
+const nails=[["Gel mani & pedi",500],["Gel polish manicure",250],["Gents pedi & gel pedi",300],["Nail extensions",300],["Rubber base overlay",250],["Gel toes",180]];
+const lashes=[["Volume lashes",450],["Volume refill",350],["Hybrid lashes",370],["Classic lashes",300]];
+const massage=[["Full body massage",450]];
+const addons=[["French",50],["Nail art",50],["Chrome",50],["Gel soak-off",50]];
+const li=a=>a.map(([n,p])=>`<li><span>${n}</span><b>R${p}</b></li>`).join('');
+$('mNails').innerHTML=li(nails);$('mLashes').innerHTML=li(lashes);$('mMassage').innerHTML=li(massage);
+
+/* mobile menu */
+const mb=$('mbtn'),ov=$('ov');
+const setMenu=o=>{ov.classList.toggle('open',o);mb.setAttribute('aria-expanded',o);mb.firstChild.textContent=o?'Close':'Menu';document.body.style.overflow=o?'hidden':'';if(o)updBar(true)};
+mb.addEventListener('click',()=>setMenu(!ov.classList.contains('open')));
+ov.addEventListener('click',e=>{if(e.target.closest('a'))setMenu(false)});
+addEventListener('keydown',e=>{if(e.key==='Escape'&&ov.classList.contains('open'))setMenu(false)});
+
+/* portfolio */
+const photos=[
+ ["french-gold-flower","nails","Classic French with marble and gold flower accent","big"],
+ ["lashes-volume","lashes","Full volume lash extensions","tall"],
+ ["red-french-stiletto","nails","Red French stilettos",""],
+ ["black-micro-french","nails","Black micro French with hand-painted art","tall"],
+ ["copper-chrome","nails","Copper chrome stilettos",""],
+ ["lashes-wispy","lashes","Wispy volume lashes",""],
+ ["matte-noir-stiletto","nails","Matte black stilettos with red tips","big"],
+ ["bridal-almond-french","nails","Almond French with a natural finish",""],
+ ["gold-star-art","nails","Gold foil and star nail art",""]];
+const gal=$('gal');
+gal.innerHTML=photos.map(([f,c,t,s],i)=>`<button class="${s}" data-c="${c}" data-i="${i}" aria-label="Open photo: ${t}"><img src="img/${f}.webp" alt="${t}" loading="${i<2?'eager':'lazy'}"><span>${t}</span></button>`).join('');
+let shown=photos.map((_,i)=>i);
+const items=()=>[...gal.querySelectorAll('button:not([hidden])')];
+const gCount=()=>{const it=items();const k=Math.min(it.length-1,Math.round(gal.scrollLeft/((it[0]?.offsetWidth||1)+12)));$('gCount').textContent=`${k+1} of ${it.length}`;return k};
+document.querySelectorAll('.chip').forEach(ch=>ch.addEventListener('click',()=>{
+ document.querySelectorAll('.chip').forEach(c=>c.setAttribute('aria-pressed',c===ch));
+ const f=ch.dataset.f;shown=[];
+ gal.querySelectorAll('button').forEach(b=>{const on=f==='all'||b.dataset.c===f;b.hidden=!on;if(on)shown.push(+b.dataset.i)});
+ gal.scrollTo({left:0});gCount();
+}));
+const gStep=d=>{const it=items(),k=gCount(),n=it[Math.max(0,Math.min(it.length-1,k+d))];gal.scrollTo({left:n.offsetLeft-gal.offsetLeft-parseFloat(getComputedStyle(gal).paddingLeft),behavior:'smooth'})};
+$('gPrev').onclick=()=>gStep(-1);$('gNext').onclick=()=>gStep(1);
+let gt;gal.addEventListener('scroll',()=>{clearTimeout(gt);gt=setTimeout(gCount,80)},{passive:true});
+gCount();
+
+/* lightbox with swipe */
+const lb=$('lb'),track=$('track');let cur=0;
+const lbCount=()=>{const k=Math.round(track.scrollLeft/track.clientWidth);cur=shown[k]??cur;$('lbCount').textContent=`${k+1} of ${shown.length}`;return k};
+const openLb=i=>{
+ track.innerHTML=shown.map(j=>`<figure class="slide"><img src="img/${photos[j][0]}.webp" alt="${photos[j][2]}"><p>${photos[j][2]}</p></figure>`).join('');
+ try{lb.showModal()}catch(_){lb.setAttribute('open','')}
+ document.body.style.overflow='hidden';
+ const k=shown.indexOf(i);requestAnimationFrame(()=>{track.scrollLeft=k*track.clientWidth;lbCount()});
+};
+const closeLb=()=>{lb.close();document.body.style.overflow=''};
+lb.addEventListener('close',()=>{document.body.style.overflow=''});
+gal.addEventListener('click',e=>{const b=e.target.closest('button');if(b)openLb(+b.dataset.i)});
+const lbStep=d=>{const k=lbCount();track.scrollTo({left:Math.max(0,Math.min(shown.length-1,k+d))*track.clientWidth,behavior:'smooth'})};
+$('lbClose').onclick=closeLb;$('lbPrev').onclick=()=>lbStep(-1);$('lbNext').onclick=()=>lbStep(1);
+lb.addEventListener('keydown',e=>{if(e.key==='ArrowRight')lbStep(1);if(e.key==='ArrowLeft')lbStep(-1)});
+let lt;track.addEventListener('scroll',()=>{clearTimeout(lt);lt=setTimeout(lbCount,80)},{passive:true});
+$('lbBook').onclick=()=>{const k=lbCount();const n=$('fNotes');n.value=`I'd love a look like "${photos[shown[k]][2]}" from your portfolio.`;n.dispatchEvent(new Event('input',{bubbles:true}));closeLb();$('book').scrollIntoView({behavior:'smooth'})};
+
+/* reviews */
+const reviews=[
+ ["Soft gel tips done by Tanya. She came to me and delivered this flawless set! The French is so neat, the nude is perfect, and I love the little gems.","Lorraine S."],
+ ["Tanya is so accommodating. She definitely knows what she is doing. Not to mention she even does house calls so you can be at your safe haven and still look fabulous! Definitely my forever go-to person.","Gertrude N."],
+ ["It was an amazing experience. Relaxing and I enjoyed every bit of it, not forgetting going back with pretty hands. 100% recommend Tanya’s service.","Laurraine K."],
+ ["She’s the best. She matched what I wanted. I would go there over and over again. Thanks Tanya, keep it up.","Mpaso F."],
+ ["Well done Tanya. I love what you did to my nails.","Alice M."]];
+const qs=$('qs'),dots=$('dots');
+qs.innerHTML=reviews.map(([q,n])=>`<figure class="q"><blockquote>“${q}”</blockquote><figcaption><b>${n}</b>, Google review</figcaption></figure>`).join('');
+dots.innerHTML=reviews.map(()=>'<i></i>').join('');
+const qi=()=>Math.round(qs.scrollLeft/(qs.clientWidth+32));
+const qDots=()=>{const k=qi();[...dots.children].forEach((d,j)=>d.classList.toggle('on',j===k))};
+const qGo=d=>{const k=(qi()+d+reviews.length)%reviews.length;qs.scrollTo({left:k*(qs.clientWidth+32),behavior:'smooth'})};
+$('qPrev').onclick=()=>qGo(-1);$('qNext').onclick=()=>qGo(1);
+qs.addEventListener('keydown',e=>{if(e.key==='ArrowRight')qGo(1);if(e.key==='ArrowLeft')qGo(-1)});
+let qt;qs.addEventListener('scroll',()=>{clearTimeout(qt);qt=setTimeout(qDots,60)},{passive:true});
+qDots();
+
+/* booking form */
+const groups=[["Nails",nails],["Add-ons",addons],["Lashes",lashes],["Massage",massage]];
+let n=0;
+$('picks').innerHTML=groups.map(([g,a])=>`<p class="grp">${g}</p><div class="pick">${a.map(([t,p])=>`<label><input type="checkbox" id="t${n++}" value="${t}" data-p="${p}"><span>${t}<em>R${p}</em></span></label>`).join('')}</div>`).join('');
+const form=$('bf'),send=$('send'),tot=$('tot'),err=$('err');
+const val=id=>$(id).value.trim();
+const nice=d=>{if(!d)return'';const [y,m,dd]=d.split('-').map(Number);return new Date(y,m-1,dd).toLocaleDateString('en-ZA',{weekday:'long',day:'numeric',month:'long'})};
+const build=()=>{
+ const t=[...form.querySelectorAll('#picks input:checked')];
+ const sum=t.reduce((s,x)=>s+ +x.dataset.p,0);
+ tot.textContent='R'+sum;
+ const lines=["Hi Tanya, I'd like to book an appointment.","",`Name: ${val('fName')||'-'}`,`Treatments: ${t.map(x=>x.value).join(', ')||'-'}`,`Preferred date: ${nice(val('fDate'))||'Flexible'}`,`Preferred time: ${val('fTime')||'Any time'}`,`Area: ${val('fArea')||'-'}`];
+ if(val('fNotes'))lines.push(`Notes: ${val('fNotes')}`);
+ lines.push(`Estimated total: R${sum} plus call-out fee`);
+ send.href='https://wa.me/27613952654?text='+encodeURIComponent(lines.join('\n'));
+ return t.length;
+};
+form.addEventListener('input',()=>{build();err.textContent=''});
+form.addEventListener('change',build);
+form.addEventListener('submit',e=>e.preventDefault());
+send.addEventListener('click',e=>{const k=build();if(!val('fName')||!k){e.preventDefault();err.textContent=!val('fName')?'Add your name so Tanya knows who the booking is for.':'Choose at least one treatment.';(!val('fName')?$('fName'):$('t0')).focus()}});
+build();
+
+/* sticky booking bar: shows once the hero buttons scroll away, hides at the booking form */
+const bar=$('bar');let heroVis=true,bookVis=false;
+function updBar(force){const on=!force&&!heroVis&&!bookVis&&!ov.classList.contains('open');bar.classList.toggle('on',on);bar.setAttribute('aria-hidden',!on);bar.querySelectorAll('a').forEach(a=>a.tabIndex=on?0:-1)}
+const barObs=new IntersectionObserver(es=>{es.forEach(x=>{if(x.target.id==='heroCta')heroVis=x.isIntersecting;else bookVis=x.isIntersecting});updBar()},{threshold:0});
+barObs.observe($('heroCta'));barObs.observe($('book'));
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
